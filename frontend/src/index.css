@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer utilities {
+    .bg-gradient-custom {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+  }
+
+html, body {
+  @apply bg-gray-900 text-white;
+}
